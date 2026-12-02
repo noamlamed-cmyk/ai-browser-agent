@@ -1,0 +1,16 @@
+{
+  "name": "ai-browser-agent",
+  "version": "1.0.0",
+  "description": "An LLM-driven agent that controls a real browser to complete tasks written in natural language",
+  "main": "agent.js",
+  "scripts": {
+    "start": "node --env-file=.env agent.js"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": { "node": ">=20.6" },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "playwright": "^1.60.0"
+  }
+}
